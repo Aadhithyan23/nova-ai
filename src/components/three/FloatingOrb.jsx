@@ -19,7 +19,7 @@ const FloatingOrb = () => {
  return (
   <group ref={meshRef}>
 
-    {/* Main Glass Orb */}
+    {/* --- Main Glass Orb ----*/}
     <mesh>
 
       <sphereGeometry args={[1.5, 64, 64]} />
@@ -38,7 +38,7 @@ const FloatingOrb = () => {
 
     </mesh>
 
-    {/* Wireframe Ring */}
+    {/* ---- Wireframe Ring ---- */}
     <mesh>
 
       <sphereGeometry args={[1.7, 32, 32]} />

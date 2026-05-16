@@ -14,12 +14,12 @@ const Navbar = () => {
 
             <nav className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
 
-                {/* Logo */}
+                {/* ---- Logo ---- */}
                 <h2 className="text-3xl font-bold text-white">
                     Nova AI
                 </h2>
 
-                {/* Desktop Menu */}
+                {/* ---- Desktop Menu ---- */}
                 <ul className="hidden md:flex items-center gap-10 text-white">
 
                     <li className="cursor-pointer hover:text-blue-400 transition">
@@ -36,22 +36,11 @@ const Navbar = () => {
 
                 </ul>
 
-                {/* Desktop Button */}
-                {/* <button className="hidden md:block bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-full text-white hover:scale-105 active:scale-95">
-
-                    Get Started
-
-                </button> */}
                 <PrimaryButton className={`hidden md:block py-3`}>Get Started</PrimaryButton>
 
-                {/* Mobile Menu Button */}
-                <button
-                    onClick={() => setIsOpen(!isOpen)}
-                    className="md:hidden text-white"
-                >
-
+                {/* ---- Mobile Menu Button ---- */}
+                <button onClick={() => setIsOpen(!isOpen)} className="md:hidden text-white">
                     {isOpen ? <X size={34} /> : <Menu size={34} />}
-
                 </button>
 
             </nav>
@@ -75,11 +64,11 @@ const Navbar = () => {
                             Pricing
                         </li>
 
-                        <button className="bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-full text-white mt-4">
+                        <PrimaryButton className={`py-3 mt-4`}>Get Started</PrimaryButton>
 
+                        {/* <button className="bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-full text-white mt-4">
                             Get Started
-
-                        </button>
+                        </button> */}
 
                     </ul>
 

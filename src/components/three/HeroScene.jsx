@@ -12,7 +12,7 @@ const HeroScene = () => {
 
       <Canvas camera={{ position: [0, 0, 5] }}>
 
-        {/* Lights */}
+        {/* ---- Lights ---- */}
         <ambientLight intensity={1.5} />
 
         <directionalLight
@@ -20,10 +20,10 @@ const HeroScene = () => {
           intensity={2}
         />
 
-        {/* 3D Object */}
+        {/* ---- 3D Object ---- */}
         <FloatingOrb />
 
-        {/* Mouse Interaction */}
+        {/* ---- Mouse Interaction ---- */}
         <OrbitControls
           enableZoom={false}
           autoRotate

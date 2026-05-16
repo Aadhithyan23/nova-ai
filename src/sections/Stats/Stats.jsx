@@ -1,13 +1,13 @@
 import React from "react";
 import { statsData } from "@/data/statsData";
-import StatsCard from "@/components/ui/StatsCard";
+import StatsCard from "@/components/ui/cards/StatsCard";
 
 const Stats = () => {
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8">
 
       <div className="max-w-7xl mx-auto">
-        {/* Section Header */}
+        {/* ----Section Header ---- */}
         <div className="text-center mb-16">
 
           <p className="text-blue-400 uppercase tracking-[4px] text-sm mb-4">Performance</p>
@@ -24,7 +24,7 @@ const Stats = () => {
 
         </div>
 
-        {/* Stats Grid */}
+        {/* ---- Stats Grid ---- */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
           {statsData.map((stat) => (
