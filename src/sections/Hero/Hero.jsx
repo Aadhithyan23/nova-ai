@@ -54,7 +54,7 @@ const Hero = () => {
                             AI Powered Platform
                         </p>
 
-                        <h1 ref={headingRef} className="text-4xl sm:text-6xl lg:text-7xl font-bold leading-tight">
+                        <h1 ref={headingRef} className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight">
                             Build Smarter <br />
                             <span className="text-blue-400">
                                 AI Workflows

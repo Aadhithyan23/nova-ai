@@ -66,10 +66,6 @@ const Navbar = () => {
 
                         <PrimaryButton className={`py-3 mt-4`}>Get Started</PrimaryButton>
 
-                        {/* <button className="bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-full text-white mt-4">
-                            Get Started
-                        </button> */}
-
                     </ul>
 
                 </div>
